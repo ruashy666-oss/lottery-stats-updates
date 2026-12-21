@@ -1,0 +1,10 @@
+{
+  "versionCode": 3,
+  "versionName": "2.1",
+  "encoding": "binary",
+  "apkPath": "releases/lottery-v3.apk",
+  "size": 50068,
+  "sha256": "83eec02196d896593f5cfc2e3507e1fb0b5f07c6687341f5fbe5892566fb9b2c",
+  "publishedAt": "2026-12-21",
+  "notes": "新增软件在线版本检测、更新日志、安装包下载与完整性及签名校验。保留 V2.0 的选号、数据看板、历史查询、回测及本地记录功能。"
+}
